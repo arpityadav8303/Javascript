@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #001e4d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app {
+    border: 1px solid black;
+    height: 50vh;
+    width: 50vw;
+    background-color: #fff;
+    margin-top: 100px;
+}
+
+.app h1 {
+    font-size: 25px;
+    color: #001e4d;
+    border-bottom: 1px solid black;
+    font-weight: 600;
+    padding-bottom: 30px;
+    margin: 8px;
+}
+
+.quiz {
+    padding: 20px 0;
+}
+
+.quiz h2 {
+    font-size: 17px;
+    color: #001e4d;
+    font-weight: 600;
+}
+
+.btn {
+    display: block;
+    margin: 8px;
+    padding: 8px;
+    width: 98%;
+    background-color: #fff;
+    color: #222;
+    font-weight: 500;
+    text-align: left;
+    border: 1px solid #222;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+    background-color: #222;
+    color: #fff;
+}
+
+.btn:disabled {
+    cursor: no-drop;
+}
+
+#next-btn {
+    background-color: #001e4d;
+    color: #fff;
+    font-weight: 500;
+    width: 150px;
+    border: 0;
+    margin: 20px auto 0;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    display: none;
+}
+
+.correct {
+    background-color: green;
+    color: #fff;
+}
+
+.incorrect {
+    background-color: red;
+    color: #fff;
+}
